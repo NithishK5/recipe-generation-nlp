@@ -1,0 +1,11 @@
+# add large files to gitignore
+echo "checkpoints/
+data/
+kb_index.pkl
+*.pkl
+*.pt
+outputs/
+nltk_data/
+.env
+__pycache__/
+" > .gitignore
